@@ -70,7 +70,7 @@ function OtpVerify() {
 
     try {
       const response = await axios.post(
-        "https://umuhuza.store/api/users/confirm-login",
+        "http://localhost:4000/api/users/confirm-login",
         OtpVerify
       );
 

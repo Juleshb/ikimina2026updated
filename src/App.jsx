@@ -5,6 +5,7 @@ import Login from "./components/Login";
 import Logout from "./components/Logout";
 import OtpVerify from "./components/OtpVerify";
 import ResetPassword from "./components/resetpassword";
+import ForgotPassword from "./components/ForgotPassword";
 
 import Dashboard from "./components/pages/Admin/Dashboard";
 import UsersTable from "./components/pages/Admin/UsersTable";
@@ -87,6 +88,7 @@ function App() {
             <Route path="/Signup" element={<Signup />} />
             <Route path="/OtpVerify" element={<OtpVerify />} />
             <Route path="/reset-password" element={<ResetPassword />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/" element={<Login />} />
             <Route path="/logout" element={<Logout />} />
 

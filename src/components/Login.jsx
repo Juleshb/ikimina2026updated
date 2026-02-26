@@ -27,7 +27,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "https://umuhuza.store/api/users/login",
+        "http://localhost:4000/api/users/login",
         loginData
       );
 
@@ -160,6 +160,15 @@ function Login() {
               onChange={(e) => setPassword(e.target.value)}
               className="w-full px-4 py-2 border rounded-lg focus:ring-primary focus:border-primary text-gray-700"
             />
+          </div>
+
+          <div className="flex justify-end text-sm">
+            <Link
+              to="/forgot-password"
+              className="text-primary font-semibold hover:underline"
+            >
+              Forgot password?
+            </Link>
           </div>
 
           <button

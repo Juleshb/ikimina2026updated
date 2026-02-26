@@ -19,7 +19,7 @@ const TransactionPieChart = () => {
   const token = localStorage.getItem('token');
 
   const axiosInstance = axios.create({
-    baseURL: 'https://umuhuza.store/api',
+    baseURL: 'http://localhost:4000/api',
     headers: {
       Authorization: `Bearer ${token}`,
     },
