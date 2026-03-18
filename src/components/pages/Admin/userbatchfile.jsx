@@ -37,7 +37,7 @@ const BatchRegister = () => {
             setProgress(0);
             const token = localStorage.getItem('token');
             await axios.post(
-                'http://localhost:4000/api/users/batch-register',
+                'https://cepduh.site/api/users/batch-register',
                 formData,
                 {
                     headers: {

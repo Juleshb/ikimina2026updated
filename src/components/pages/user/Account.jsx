@@ -20,7 +20,7 @@ function Account() {
 
   const token = localStorage.getItem("token"); 
   const axiosInstance = axios.create({
-    baseURL: "http://localhost:4000/api",
+    baseURL: "https://cepduh.site/api",
     headers: {
       Authorization: `Bearer ${token}`,
     },

@@ -24,7 +24,7 @@ const ForgotPassword = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:4000/api/users/forgot-password",
+        "https://cepduh.site/api/users/forgot-password",
         { emailOrPhone }
       );
 
@@ -48,7 +48,7 @@ const ForgotPassword = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:4000/api/users/confirm-reset-password",
+        "https://cepduh.site/api/users/confirm-reset-password",
         {
           emailOrPhone,
           otp,
